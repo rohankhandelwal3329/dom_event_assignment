@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Events Assignment</title>
+</head>
+<body>
+  <main class="container">
+    <section class="controls" style="text-align: center;">
+      <h2>Background Colors</h2>
+      <div class="buttons">
+        <button data-color="red">red</button>
+        <button data-color="yellow">yellow</button>
+        <button data-color="green">green</button>
+        <button data-color="black">black</button>
+        <button data-color="random">random</button>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <h2 id="image-title" style="text-align: center;">Image 1</h2>
+      <div class="image-wrapper" style="margin: 15px auto; width: 50%; display: flex; justify-content: center;">
+        <img id="gallery-image" style="width: 50%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px;" src="images/img1.jpg" alt="Image 1">
+      </div>
+      <div style="display: flex; justify-content: center; gap: 10px;">
+        <button id="prev-btn" style="display: inline-block;">previous</button>
+        <button id="next-btn" style="display: inline-block;">next</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
+
+
